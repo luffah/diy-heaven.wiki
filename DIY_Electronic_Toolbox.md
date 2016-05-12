@@ -1,6 +1,7 @@
 # DIY eletronic toolbox
 Lien vers le code source: [boite à outil pour l'electronique](https://github.com/luffah/diy-heaven/blob/master/electronic/diy_electronic_toolbox.html)
-[Téléchargement](https://github.com/luffah/diy-heaven/archive/master.zip) (voir ensuite le dossier electronic/diy_electronic_toolbox.html)
+
+Lien de téléchargement de [la boite à outil](https://github.com/luffah/diy-heaven/archive/master.zip) (voir ensuite le dossier electronic/diy_electronic_toolbox.html)
 ## Utilité
 Boite à outils pour la récupération de composant électronique permettant de : 
 * déchiffrer des composants
